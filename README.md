@@ -6,7 +6,7 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-gautam--prikshit.is--a.dev-0099ff?style=for-the-badge&logo=vercel&logoColor=white)](https://gautam-prikshit.is-a.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gautam--prikshit.is--a.dev-0099ff?style=for-the-badge&logo=vercel&logoColor=white)](https://gautam-prikshit.is-a.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prikshit_Gautam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prikshit-gautam-76b1a9308/)
 [![Email](https://img.shields.io/badge/Gmail-pgautamlinkedin-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pgautamlinkedin@gmail.com)
 [![Medium](https://img.shields.io/badge/Medium-@prikshitgautam27-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@prikshitgautam27)
