@@ -238,6 +238,5 @@ print(f"{me.name} — {me.role}")
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:0099ff,100:06b6d4&height=120&section=footer&animation=fadeIn" width="100%"/>
 
-**⭐ If you find my work interesting, please star my repos — it means a lot!**
 
 </div>
