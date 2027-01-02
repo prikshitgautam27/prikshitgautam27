@@ -16,7 +16,7 @@
 
 ## Professional Summary
 
-Electronics & Computer Engineering student at **Thapar Institute of Engineering & Technology** with a **CGPA of 8.56**, strong foundations in **Python, SQL, data analysis, visualization, statistics, and machine learning**, and hands-on experience building analytical and AI-powered applications.
+Electronics & Computer Engineering student at **Thapar Institute of Engineering & Technology** with a **CGPA of 8.65**, strong foundations in **Python, SQL, data analysis, visualization, statistics, and machine learning**, and hands-on experience building analytical and AI-powered applications.
 
 Focused on translating complex data into reliable insights, scalable models, and decision-ready solutions. Beginning my professional journey as a **Data Analyst Intern at Innovaccer**.
 
@@ -104,7 +104,7 @@ A retrieval-augmented generation system that provides context-grounded medical i
 ### Bachelor of Engineering — Electronics & Computer Engineering
 **Thapar Institute of Engineering & Technology, Patiala** · Aug 2023 – May 2027
 
-- **CGPA:** 8.56
+- **CGPA:** 8.65
 - **Relevant Coursework:** Database Management Systems, Data Structures & Algorithms, Object-Oriented Programming, Cloud Computing, Operating Systems, Computer Networks
 
 ### Senior Secondary — CBSE
